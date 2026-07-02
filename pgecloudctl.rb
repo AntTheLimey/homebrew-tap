@@ -5,21 +5,21 @@
 class Pgecloudctl < Formula
   desc "CLI for managing pgEdge Cloud resources"
   homepage "https://github.com/AntTheLimey/pgecloudctl"
-  version "0.2.0"
+  version "0.4.0"
   license "PostgreSQL"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/AntTheLimey/pgecloudctl/releases/download/v0.2.0/pgecloudctl_0.2.0_darwin_amd64.tar.gz"
-      sha256 "7b24245384804f0ac7591f312006fcb3f09d1deab536abb405925c208d107c04"
+      url "https://github.com/AntTheLimey/pgecloudctl/releases/download/v0.4.0/pgecloudctl_0.4.0_darwin_amd64.tar.gz"
+      sha256 "a109e78f52ba7caeece9eeb7f68553ca2448d7a75b237e2c9c5d0e6176b2c1ae"
 
       define_method(:install) do
         bin.install "pgecloudctl"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/AntTheLimey/pgecloudctl/releases/download/v0.2.0/pgecloudctl_0.2.0_darwin_arm64.tar.gz"
-      sha256 "95f5c3ccc0502f2607f6ab42c61e851a03fa3db8e2d751f50b4d2e0bc5fe7a14"
+      url "https://github.com/AntTheLimey/pgecloudctl/releases/download/v0.4.0/pgecloudctl_0.4.0_darwin_arm64.tar.gz"
+      sha256 "d5ec498fe3def43858b3cc88304dffb0240120256947042ea0c52236f595709d"
 
       define_method(:install) do
         bin.install "pgecloudctl"
@@ -29,15 +29,15 @@ class Pgecloudctl < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/AntTheLimey/pgecloudctl/releases/download/v0.2.0/pgecloudctl_0.2.0_linux_amd64.tar.gz"
-      sha256 "83bf313c16b27eb445bdd5b054e7c2b60e74b20a7fb4b93930ac74225d2ab977"
+      url "https://github.com/AntTheLimey/pgecloudctl/releases/download/v0.4.0/pgecloudctl_0.4.0_linux_amd64.tar.gz"
+      sha256 "79dc1b35018e52be276aadca97bd6ddae3b7e2c44bf5a864b8fc46528bf198af"
       define_method(:install) do
         bin.install "pgecloudctl"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/AntTheLimey/pgecloudctl/releases/download/v0.2.0/pgecloudctl_0.2.0_linux_arm64.tar.gz"
-      sha256 "fa637d5136a624e59fbdf4e471e5f7fe271bbbae7185af64a97399276489e44d"
+      url "https://github.com/AntTheLimey/pgecloudctl/releases/download/v0.4.0/pgecloudctl_0.4.0_linux_arm64.tar.gz"
+      sha256 "63401048768e7d9266ccf757642694c0b8aa847e1ed83f8f13a3fe3d1e6d3794"
       define_method(:install) do
         bin.install "pgecloudctl"
       end
